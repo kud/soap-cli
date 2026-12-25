@@ -43,18 +43,18 @@
     "esbuild": "0.28.1"
   },
   "dependencies": {
-    "chalk": "5.6.2",
-    "inquirer": "13.3.2",
+    "chalk": "6.0.1",
+    "inquirer": "16.0.2",
     "signale": "1.4.0",
     "trash": "10.1.1",
     "zx": "8.8.5"
   },
   "devDependencies": {
-    "@types/node": "25.5.0",
+    "@types/node": "26.6.12",
     "@types/signale": "1.4.7",
-    "tsup": "8.5.1",
+    "tsup": "9.0.0",
     "tsx": "4.23.16",
-    "typescript": "6.0.2",
-    "vitest": "4.1.2"
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
   }
 }
